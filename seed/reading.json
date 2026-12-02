@@ -1,0 +1,450 @@
+[
+  {
+    "slug": "farmers-market",
+    "title": "A Saturday at the Farmers' Market",
+    "description": "Follow Maria on her weekly trip to the market.",
+    "level": "Elementary",
+    "content": "Every Saturday, Maria goes to the farmers' market near her house. She likes to arrive early because the best fruit sells quickly. The market has many stalls. One stall sells fresh bread, and another sells red apples and sweet strawberries. Maria always buys vegetables for her family's dinner.\n\nToday, the weather is sunny, so many people come to shop. Maria meets her neighbor, Tom, and they talk for a few minutes. Tom sells honey from his own bees. He gives Maria a small taste, and she buys two jars.\n\nMaria also enjoys the music at the market. A man plays the guitar near the entrance. At noon, Maria goes home with a full bag. She thinks the market is a friendly place, and she plans to come back next week.",
+    "estimatedReadingMinutes": 2,
+    "published": true,
+    "questions": [
+      {
+        "key": "tf-1",
+        "type": "true_false",
+        "text": "Maria goes to the market every Saturday.",
+        "sortOrder": 1,
+        "correctAnswer": "true",
+        "acceptedAnswers": [],
+        "explanation": "The first sentence says she goes every Saturday.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-2",
+        "type": "true_false",
+        "text": "Maria arrives late because the fruit is always available.",
+        "sortOrder": 2,
+        "correctAnswer": "false",
+        "acceptedAnswers": [],
+        "explanation": "She likes to arrive early because the best fruit sells quickly.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-3",
+        "type": "true_false",
+        "text": "Tom sells honey.",
+        "sortOrder": 3,
+        "correctAnswer": "true",
+        "acceptedAnswers": [],
+        "explanation": "Tom sells honey from his own bees.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-4",
+        "type": "true_false",
+        "text": "Maria buys three jars of honey.",
+        "sortOrder": 4,
+        "correctAnswer": "false",
+        "acceptedAnswers": [],
+        "explanation": "She buys two jars.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-5",
+        "type": "true_false",
+        "text": "A woman plays the piano at the market.",
+        "sortOrder": 5,
+        "correctAnswer": "false",
+        "acceptedAnswers": [],
+        "explanation": "A man plays the guitar near the entrance.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-6",
+        "type": "true_false",
+        "text": "Maria wants to visit the market again next week.",
+        "sortOrder": 6,
+        "correctAnswer": "true",
+        "acceptedAnswers": [],
+        "explanation": "She plans to come back next week.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "fb-1",
+        "type": "fill_blank",
+        "text": "I bought a ripe tomato from a vegetable _____ in the market.",
+        "sortOrder": 1,
+        "correctAnswer": "stall",
+        "acceptedAnswers": [],
+        "explanation": "A stall is a small booth where goods are sold.",
+        "vocabularyWord": "stall"
+      },
+      {
+        "key": "fb-2",
+        "type": "fill_blank",
+        "text": "This bread is very _____. It was baked this morning.",
+        "sortOrder": 2,
+        "correctAnswer": "fresh",
+        "acceptedAnswers": [],
+        "explanation": "Fresh means recently made, not old.",
+        "vocabularyWord": "fresh"
+      },
+      {
+        "key": "fb-3",
+        "type": "fill_blank",
+        "text": "My _____ lives in the house next to mine.",
+        "sortOrder": 3,
+        "correctAnswer": "neighbor",
+        "acceptedAnswers": [
+          "neighbour"
+        ],
+        "explanation": "A neighbor lives near you. \"Neighbour\" is the British spelling.",
+        "vocabularyWord": "neighbor"
+      },
+      {
+        "key": "fb-4",
+        "type": "fill_blank",
+        "text": "Please wait for me at the _____ of the park.",
+        "sortOrder": 4,
+        "correctAnswer": "entrance",
+        "acceptedAnswers": [],
+        "explanation": "The entrance is the place where you go in.",
+        "vocabularyWord": "entrance"
+      },
+      {
+        "key": "fb-5",
+        "type": "fill_blank",
+        "text": "Can I _____ your soup? It smells delicious!",
+        "sortOrder": 5,
+        "correctAnswer": "taste",
+        "acceptedAnswers": [],
+        "explanation": "To taste means to try a small amount of food.",
+        "vocabularyWord": "taste"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "entrance",
+        "definition": "the place where you go into a building or area",
+        "exampleSentence": null
+      },
+      {
+        "word": "fresh",
+        "definition": "recently made or picked; not old",
+        "exampleSentence": null
+      },
+      {
+        "word": "neighbor",
+        "definition": "a person who lives near you",
+        "exampleSentence": null
+      },
+      {
+        "word": "stall",
+        "definition": "a small table or booth where goods are sold",
+        "exampleSentence": null
+      },
+      {
+        "word": "taste",
+        "definition": "to try a small amount of food or drink",
+        "exampleSentence": null
+      }
+    ]
+  },
+  {
+    "slug": "remote-work",
+    "title": "The Rise of Remote Work",
+    "description": "How working from home changed modern life, and what comes next.",
+    "level": "Intermediate",
+    "content": "Over the past decade, working from home has changed from a rare perk into a common way of life for millions of people. Advances in video calls and online tools made this shift possible, and the global pandemic accelerated it dramatically. Many companies discovered that their employees could remain productive without sitting in an office every day.\n\nRemote work offers clear benefits. Workers save time and money because they no longer commute, and many report a better balance between work and personal life. Employers can also hire talented people from anywhere in the world.\n\nHowever, working from home is not without drawbacks. Some employees feel isolated because they rarely see their colleagues in person. Others struggle to separate their job from their home life, so they work longer hours than before. To overcome these problems, many organizations now adopt a hybrid model, in which staff spend some days at the office and others at home. Experts believe this flexible approach may become the standard for the future.",
+    "estimatedReadingMinutes": 3,
+    "published": true,
+    "questions": [
+      {
+        "key": "tf-1",
+        "type": "true_false",
+        "text": "The passage says the pandemic helped speed up remote work.",
+        "sortOrder": 1,
+        "correctAnswer": "true",
+        "acceptedAnswers": [],
+        "explanation": "The pandemic \"accelerated\" the shift to working from home.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-2",
+        "type": "true_false",
+        "text": "According to the passage, remote workers have a longer commute.",
+        "sortOrder": 2,
+        "correctAnswer": "false",
+        "acceptedAnswers": [],
+        "explanation": "Remote workers no longer commute at all.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-3",
+        "type": "true_false",
+        "text": "Employers can hire people from other countries.",
+        "sortOrder": 3,
+        "correctAnswer": "true",
+        "acceptedAnswers": [],
+        "explanation": "Employers can hire talented people from anywhere in the world.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-4",
+        "type": "true_false",
+        "text": "All employees feel more connected when they work from home.",
+        "sortOrder": 4,
+        "correctAnswer": "false",
+        "acceptedAnswers": [],
+        "explanation": "Some employees feel isolated because they rarely see colleagues.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-5",
+        "type": "true_false",
+        "text": "Some people work longer hours at home than before.",
+        "sortOrder": 5,
+        "correctAnswer": "true",
+        "acceptedAnswers": [],
+        "explanation": "Some struggle to separate work from home life and work longer hours.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-6",
+        "type": "true_false",
+        "text": "Experts think hybrid work will disappear soon.",
+        "sortOrder": 6,
+        "correctAnswer": "false",
+        "acceptedAnswers": [],
+        "explanation": "Experts believe the flexible hybrid approach may become the standard.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "fb-1",
+        "type": "fill_blank",
+        "text": "My daily _____ to the office takes almost an hour by train.",
+        "sortOrder": 1,
+        "correctAnswer": "commute",
+        "acceptedAnswers": [],
+        "explanation": "Commute is the regular trip between home and work.",
+        "vocabularyWord": "commute"
+      },
+      {
+        "key": "fb-2",
+        "type": "fill_blank",
+        "text": "I feel most _____ in the morning, when the house is quiet.",
+        "sortOrder": 2,
+        "correctAnswer": "productive",
+        "acceptedAnswers": [],
+        "explanation": "Productive means getting a lot done.",
+        "vocabularyWord": "productive"
+      },
+      {
+        "key": "fb-3",
+        "type": "fill_blank",
+        "text": "Living alone in a remote village, she often felt _____.",
+        "sortOrder": 3,
+        "correctAnswer": "isolated",
+        "acceptedAnswers": [],
+        "explanation": "Isolated means feeling alone or cut off from others.",
+        "vocabularyWord": "isolated"
+      },
+      {
+        "key": "fb-4",
+        "type": "fill_blank",
+        "text": "The only _____ of the new phone is its short battery life.",
+        "sortOrder": 4,
+        "correctAnswer": "drawback",
+        "acceptedAnswers": [],
+        "explanation": "A drawback is a disadvantage.",
+        "vocabularyWord": "drawback"
+      },
+      {
+        "key": "fb-5",
+        "type": "fill_blank",
+        "text": "The school uses a _____ approach, combining online lessons with classroom teaching.",
+        "sortOrder": 5,
+        "correctAnswer": "hybrid",
+        "acceptedAnswers": [],
+        "explanation": "Hybrid means a combination of two different things.",
+        "vocabularyWord": "hybrid"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "commute",
+        "definition": "to travel regularly between home and work",
+        "exampleSentence": null
+      },
+      {
+        "word": "drawback",
+        "definition": "a disadvantage or negative point",
+        "exampleSentence": null
+      },
+      {
+        "word": "hybrid",
+        "definition": "made of two different things combined",
+        "exampleSentence": null
+      },
+      {
+        "word": "isolated",
+        "definition": "feeling alone or separate from other people",
+        "exampleSentence": null
+      },
+      {
+        "word": "productive",
+        "definition": "doing or achieving a lot",
+        "exampleSentence": null
+      }
+    ]
+  },
+  {
+    "slug": "forest-networks",
+    "title": "The Hidden Language of Forests",
+    "description": "What scientists are learning about the underground networks connecting trees.",
+    "level": "Advanced",
+    "content": "Beneath the floor of a quiet forest lies a vast and intricate network of fungal threads known as mycorrhizal networks. Researchers have long known that these fungi form partnerships with tree roots, but recent studies suggest the relationship is far more sophisticated than previously assumed. Through these underground connections, trees appear to exchange nutrients, water, and even chemical warnings.\n\nIn one widely discussed experiment, scientists observed that when a tree was attacked by insects, neighboring trees increased their production of defensive compounds. Some ecologists interpret this as evidence of cooperation, yet others remain skeptical, arguing that the data may reflect a simple chemical reaction rather than deliberate communication.\n\nRegardless of the debate, the findings have transformed how foresters think about woodland management. Clearing large areas may disrupt delicate connections that sustain entire ecosystems. Consequently, conservationists increasingly advocate for selective harvesting that preserves mature \"hub\" trees, which seem to support younger seedlings. While much remains uncertain, the research challenges the traditional view of forests as collections of competing individuals.",
+    "estimatedReadingMinutes": 4,
+    "published": true,
+    "questions": [
+      {
+        "key": "tf-1",
+        "type": "true_false",
+        "text": "Mycorrhizal networks are made of fungal threads.",
+        "sortOrder": 1,
+        "correctAnswer": "true",
+        "acceptedAnswers": [],
+        "explanation": "The passage describes a network of fungal threads.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-2",
+        "type": "true_false",
+        "text": "Scientists agree completely that trees deliberately communicate.",
+        "sortOrder": 2,
+        "correctAnswer": "false",
+        "acceptedAnswers": [],
+        "explanation": "Some ecologists are skeptical and see a simple chemical reaction.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-3",
+        "type": "true_false",
+        "text": "In the experiment, neighboring trees produced more defensive compounds after an attack.",
+        "sortOrder": 3,
+        "correctAnswer": "true",
+        "acceptedAnswers": [],
+        "explanation": "Neighboring trees increased production of defensive compounds.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-4",
+        "type": "true_false",
+        "text": "The passage suggests that clearing large forest areas has no effect on ecosystems.",
+        "sortOrder": 4,
+        "correctAnswer": "false",
+        "acceptedAnswers": [],
+        "explanation": "Clearing large areas may disrupt connections that sustain ecosystems.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-5",
+        "type": "true_false",
+        "text": "Mature \"hub\" trees are thought to support younger seedlings.",
+        "sortOrder": 5,
+        "correctAnswer": "true",
+        "acceptedAnswers": [],
+        "explanation": "Hub trees seem to support younger seedlings.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "tf-6",
+        "type": "true_false",
+        "text": "The passage claims forests are simply groups of competing individuals.",
+        "sortOrder": 6,
+        "correctAnswer": "false",
+        "acceptedAnswers": [],
+        "explanation": "The research challenges that traditional view.",
+        "vocabularyWord": null
+      },
+      {
+        "key": "fb-1",
+        "type": "fill_blank",
+        "text": "The watchmaker repaired the _____ mechanism with remarkable patience.",
+        "sortOrder": 1,
+        "correctAnswer": "intricate",
+        "acceptedAnswers": [],
+        "explanation": "Intricate describes something with many fine, connected parts.",
+        "vocabularyWord": "intricate"
+      },
+      {
+        "key": "fb-2",
+        "type": "fill_blank",
+        "text": "Heavy construction noise can _____ the sleep of nearby residents.",
+        "sortOrder": 2,
+        "correctAnswer": "disrupt",
+        "acceptedAnswers": [],
+        "explanation": "To disrupt is to interrupt or disturb normal activity.",
+        "vocabularyWord": "disrupt"
+      },
+      {
+        "key": "fb-3",
+        "type": "fill_blank",
+        "text": "Many scientists remain _____ about claims that have not been tested repeatedly.",
+        "sortOrder": 3,
+        "correctAnswer": "skeptical",
+        "acceptedAnswers": [
+          "sceptical"
+        ],
+        "explanation": "Skeptical means doubtful. \"Sceptical\" is the British spelling.",
+        "vocabularyWord": "skeptical"
+      },
+      {
+        "key": "fb-4",
+        "type": "fill_blank",
+        "text": "A balanced diet helps to _____ our energy throughout the day.",
+        "sortOrder": 4,
+        "correctAnswer": "sustain",
+        "acceptedAnswers": [],
+        "explanation": "To sustain is to keep something going over time.",
+        "vocabularyWord": "sustain"
+      },
+      {
+        "key": "fb-5",
+        "type": "fill_blank",
+        "text": "Environmental groups _____ stronger laws to protect rivers.",
+        "sortOrder": 5,
+        "correctAnswer": "advocate",
+        "acceptedAnswers": [],
+        "explanation": "To advocate is to publicly support a plan or idea.",
+        "vocabularyWord": "advocate"
+      }
+    ],
+    "vocabulary": [
+      {
+        "word": "advocate",
+        "definition": "to publicly support an idea or plan",
+        "exampleSentence": null
+      },
+      {
+        "word": "disrupt",
+        "definition": "to interrupt or disturb the normal way something works",
+        "exampleSentence": null
+      },
+      {
+        "word": "intricate",
+        "definition": "having many small parts that are closely connected; very detailed",
+        "exampleSentence": null
+      },
+      {
+        "word": "skeptical",
+        "definition": "doubting that something is true or useful",
+        "exampleSentence": null
+      },
+      {
+        "word": "sustain",
+        "definition": "to keep something going or alive over time",
+        "exampleSentence": null
+      }
+    ]
+  }
+]
