@@ -10,7 +10,9 @@
     "typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.test.json",
     "test": "vitest run",
     "test:watch": "vitest",
-    "seed:exercises": "tsx src/scripts/seed-exercises.ts"
+    "seed:exercises": "tsx src/scripts/seed-exercises.ts",
+    "seed:reading": "tsx src/scripts/seed-reading.ts",
+    "seed": "pnpm seed:exercises && pnpm seed:reading"
   },
   "keywords": [],
   "author": "",
