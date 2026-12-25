@@ -7,6 +7,8 @@ export interface IUser extends Document {
   isActive: boolean;
   createdAt: Date;
   updatedAt: Date;
+  username?: string;
+  avatarUrl?: string;
 }
 
 const userSchema = new Schema<IUser>(
@@ -17,6 +19,17 @@ const userSchema = new Schema<IUser>(
       trim: true,
       minlength: 2,
       maxlength: 50,
+    },
+
+    username: {
+      type: String,
+      unique: true,
+      sparse: true,
+      lowercase: true,
+      trim: true,
+      minlength: 3,
+      maxlength: 20,
+      match: /^[a-z0-9_]+$/,
     },
 
     email: {
@@ -32,6 +45,12 @@ const userSchema = new Schema<IUser>(
       type: String,
       required: true,
       select: false,
+    },
+
+    avatarUrl: {
+      type: String,
+      trim: true,
+      maxlength: 500,
     },
 
     isActive: {
