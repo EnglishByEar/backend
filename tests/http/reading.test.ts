@@ -12,8 +12,10 @@ describe("Reading routes: validation and authentication", () => {
     expect((await request(app).get("/api/reading/passages?page=0")).status).toBe(400);
   });
 
-  it("validates ids", async () => {
-    expect((await request(app).get("/api/reading/passages/not-an-id")).status).toBe(400);
+  it("rejects passage references that are neither an id nor a slug", async () => {
+    expect((await request(app).get("/api/reading/passages/bad_slug!")).status).toBe(400);
+    expect((await request(app).get("/api/reading/passages/-leading-dash")).status).toBe(400);
+    expect((await request(app).get("/api/reading/passages/UPPER%20CASE")).status).toBe(400);
   });
 
   it("requires authentication to start, submit and read results", async () => {
