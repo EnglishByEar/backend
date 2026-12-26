@@ -7,6 +7,9 @@ import authRoutes from "./modules/auth/auth.routes.js";
 import exerciseRoutes from "./modules/exercises/exercise.routes.js";
 import readingRoutes from "./modules/reading/reading.routes.js";
 import { errorHandler } from "./middlewares/error-handler.js";
+import userRoutes from "./modules/users/user.routes.js";
+import progressRoutes from "./modules/progress/progress.routes.js";
+import leaderboardRoutes from "./modules/leaderboard/leaderboard.routes.js";
 
 const app = express();
 
@@ -34,6 +37,9 @@ app.get("/api/health", (_req, res) => {
 app.use("/api/auth", authRoutes);
 app.use("/api/exercises", exerciseRoutes);
 app.use("/api/reading", readingRoutes);
+app.use("/api/users", userRoutes);
+app.use("/api/progress", progressRoutes);
+app.use("/api/leaderboard", leaderboardRoutes);
 
 // 404 handler
 app.use((_req, res) => {
