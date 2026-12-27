@@ -2,7 +2,6 @@ import { describe, expect, it } from "vitest";
 import request from "supertest";
 import app from "../../src/app.js";
 
-// These tests never reach the database: every request is rejected earlier.
 describe("HTTP basics", () => {
   it("GET /api/health returns 200", async () => {
     const res = await request(app).get("/api/health");

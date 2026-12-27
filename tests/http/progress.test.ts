@@ -2,7 +2,6 @@ import { describe, expect, it } from "vitest";
 import request from "supertest";
 import app from "../../src/app.js";
 
-// None of these reach the database: every request is rejected earlier.
 describe("Profile, progress and leaderboard: authentication and validation", () => {
   it.each([
     ["get", "/api/users/me"],

@@ -4,7 +4,6 @@ import app from "../../src/app.js";
 
 const ID = "507f1f77bcf86cd799439011";
 
-// None of these reach the database: every request is rejected earlier.
 describe("Reading routes: validation and authentication", () => {
   it("validates list query parameters", async () => {
     expect((await request(app).get("/api/reading/passages?level=Expert")).status).toBe(400);

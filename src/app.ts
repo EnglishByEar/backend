@@ -41,7 +41,6 @@ app.use("/api/users", userRoutes);
 app.use("/api/progress", progressRoutes);
 app.use("/api/leaderboard", leaderboardRoutes);
 
-// 404 handler
 app.use((_req, res) => {
   res.status(404).json({
     success: false,

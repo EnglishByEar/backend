@@ -36,7 +36,6 @@ export async function createExercise(slug: string, title = slug) {
   });
 }
 
-/** 12:00 UTC, `daysAgo` days before today (UTC). */
 export function at(daysAgo: number, hourUtc = 12): Date {
   const date = new Date();
   date.setUTCDate(date.getUTCDate() - daysAgo);

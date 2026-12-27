@@ -22,7 +22,6 @@ export async function registerAndLogin(user = testUser) {
   };
 }
 
-/** Extracts the raw refresh token from a response's Set-Cookie header. */
 export function getRefreshCookie(res: Response): string {
   const cookies = ([] as string[]).concat(res.headers["set-cookie"] ?? []);
   const cookie = cookies.find((c) => c.startsWith("refreshToken="));
