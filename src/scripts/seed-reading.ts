@@ -7,10 +7,6 @@ import { ReadingPassage } from "../modules/reading/reading.model.js";
 import { ReadingAnswerKey } from "../modules/reading/reading-answer-key.model.js";
 import { READING_LEVELS, QUESTION_TYPES } from "../modules/reading/reading.types.js";
 
-// Run from the project root:  pnpm seed:reading
-// Safe to run repeatedly: passages are upserted by slug, answer keys by passage.
-// Question keys (tf-1, fb-2 ...) are stable, so existing attempts stay valid.
-
 const questionSchema = z.object({
   key: z.string().regex(/^[a-z0-9-]+$/i),
   type: z.enum(QUESTION_TYPES),
@@ -86,7 +82,6 @@ async function main() {
         $set: {
           ...fields,
           ...(description ? { description } : {}),
-          // Public questions carry no answers.
           questions: questions.map(({ key, type, text, sortOrder }) => ({
             key,
             type,

@@ -9,9 +9,6 @@ import {
   EXERCISE_DIFFICULTIES,
 } from "../modules/exercises/exercise.model.js";
 
-// Run from the project root:  pnpm seed:exercises
-// Safe to run repeatedly: exercises are upserted by slug.
-
 const seedItemSchema = z.object({
   slug: z.string().min(1),
   title: z.string().min(1),
@@ -19,8 +16,6 @@ const seedItemSchema = z.object({
   difficulty: z.enum(EXERCISE_DIFFICULTIES),
   category: z.enum(EXERCISE_CATEGORIES),
   text: z.string().min(1),
-  // Path of the audio file in the OLD storage bucket. It is informational:
-  // upload the file to your new storage and set `audioUrl` on the exercise.
   audioPath: z.string().nullable().optional(),
   published: z.boolean(),
 });
